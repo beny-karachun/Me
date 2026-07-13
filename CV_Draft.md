@@ -27,12 +27,12 @@ Technion Biotechnology student (Sem 6) bridging the gap between Life Sciences an
 *   Built with **React** (Frontend) and **Firebase** (Backend, Hosting, Google OAuth).
 *   Created interactive study tools and resource repositories, directly improving student study efficiency.
 
-**Shoresh Nutrition App** | *Founder & Developer* | [shoresh.streamlit.app](https://shoresh.streamlit.app)
+**Shoresh Nutrition App** | *Founder & Developer* | [beny-karachun.github.io/Shoresh](https://beny-karachun.github.io/Shoresh/)
 *   Developed a data-driven nutrition calculator and label creator leveraging the Israeli Ministry of Health database.
 *   Engineered a Python ETL pipeline to clean and structure government data into SQLite.
 *   Built a **Streamlit** interface with Hebrew localization and dynamic unit conversion.
 
-**MathPaste** | *Founder & Developer (Open Source)*
+**MathPaster** | *Founder & Developer (Open Source)* | [mathpaster.com](https://mathpaster.com)
 *   Created a Chrome Extension to solve the "scientific input" problem on the web.
 *   Implemented a WYSIWYG editor that injects LaTeX/MathJax directly into any text field.
 *   **Tech:** JavaScript, Chrome APIs, DOM manipulation.
@@ -83,5 +83,4 @@ Technion Biotechnology student (Sem 6) bridging the gap between Life Sciences an
 **Web Maintenance & Development** | *Aviator.co.il*
 *   Managed and maintained WordPress infrastructure for a commercial client.
 *   Handled updates, asset management, and troubleshooting.
-
 
