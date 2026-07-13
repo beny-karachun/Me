@@ -30,12 +30,12 @@ Technion Biotechnology student (Sem 6) bridging the gap between Life Sciences an
 **Shoresh Nutrition App** | *Founder & Developer* | [beny-karachun.github.io/Shoresh](https://beny-karachun.github.io/Shoresh/)
 *   Developed a data-driven nutrition calculator and label creator leveraging the Israeli Ministry of Health database.
 *   Engineered a Python ETL pipeline to clean and structure government data into SQLite.
-*   Built a **Streamlit** interface with Hebrew localization and dynamic unit conversion.
+*   Provides food search and comparison, daily and recipe nutrition calculations, and Israeli-compliant nutrition label generation.
 
-**MathPaster** | *Founder & Developer (Open Source)* | [mathpaster.com](https://mathpaster.com)
-*   Created a Chrome Extension to solve the "scientific input" problem on the web.
-*   Implemented a WYSIWYG editor that injects LaTeX/MathJax directly into any text field.
-*   **Tech:** JavaScript, Chrome APIs, DOM manipulation.
+**MathPaster** | *Founder & Developer* | [mathpaster.com](https://mathpaster.com)
+*   Bridges the gap between intuitive math input and AI-readable syntax: users compose equations visually while chatbots receive clean, unambiguous LaTeX for more accurate responses.
+*   Makes complex equations faster and less error-prone to enter through real-time WYSIWYG rendering, autocomplete, symbol palettes, and matrix tools.
+*   Eliminates external editors and copy-pasting with a keyboard-triggered overlay that inserts or edits equations directly in any web text field while keeping them local and private.
 
 **AlgoPrep** | *Founder & Lead Educator* | [algoprep.com](https://algoprep.com) | TikTok: [@algo_prep](https://tiktok.com/@algo_prep)
 *   Founded a coding education brand with thousands of followers on TikTok.
@@ -54,7 +54,7 @@ Technion Biotechnology student (Sem 6) bridging the gap between Life Sciences an
 
 **Software & Data:**
 *   **Languages:** Python (NumPy, Pandas), JavaScript/TypeScript, SQL.
-*   **Web:** React, HTML5/CSS3, Firebase, Streamlit, Chrome Extensions.
+*   **Web:** React, HTML5/CSS3, Firebase, WebAssembly, GitHub Pages, Chrome Extensions.
 *   **Tools:** Git, Linux/Bash, Docker, SSH.
 
 **Laboratory (Wet Lab):**
@@ -83,4 +83,3 @@ Technion Biotechnology student (Sem 6) bridging the gap between Life Sciences an
 **Web Maintenance & Development** | *Aviator.co.il*
 *   Managed and maintained WordPress infrastructure for a commercial client.
 *   Handled updates, asset management, and troubleshooting.
-
